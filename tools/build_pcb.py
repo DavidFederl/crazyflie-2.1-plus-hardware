@@ -26,7 +26,7 @@ geom = json.load(open(GEOM))
 net = parse(open(NETFILE).read())
 
 board = pcbnew.NewBoard(os.path.join(PROJ, "crazyflie_2.1_plus.kicad_pcb"))
-board.SetCopperLayerCount(4)
+board.SetCopperLayerCount(6)   # F sig / In1 GND / In2 sig / In3 sig / In4 GND / B sig
 tb = board.GetTitleBlock()
 tb.SetTitle("Crazyflie 2.1+ control board (recreation)")
 tb.SetCompany("Bitcraze AB (original design)")
@@ -261,9 +261,11 @@ def gnd_zone(layer, prio):
 
 
 gnd_zone(pcbnew.In1_Cu, 0)
+gnd_zone(pcbnew.In4_Cu, 0)
 
 # keep copper away from the chip antenna (right-hand tab around Y1)
-ax, ay = geom["place"]["Y1"]["pos"]
+_y1 = board.FindFootprintByReference("Y1").GetPosition()
+ax, ay = pcbnew.ToMM(_y1.x) - ORIGIN[0], pcbnew.ToMM(_y1.y) - ORIGIN[1]
 ka = pcbnew.ZONE(board)
 ka.SetIsRuleArea(True)
 ka.SetLayerSet(pcbnew.LSET.AllCuMask())
@@ -272,7 +274,7 @@ ka.SetDoNotAllowVias(True)
 ka.SetDoNotAllowZoneFills(True)
 ka.SetDoNotAllowPads(False)
 ka.SetDoNotAllowFootprints(False)
-outline_poly(ka, [(ax - 2.2, ay - 4.0), (ax + 6.0, ay - 4.0), (ax + 6.0, ay + 4.0), (ax - 2.2, ay + 4.0)])
+outline_poly(ka, [(ax - 0.3, ay - 4.0), (ax + 6.0, ay - 4.0), (ax + 6.0, ay + 4.0), (ax - 0.3, ay + 4.0)])
 ka.SetZoneName("antenna_keepout")
 board.Add(ka)
 
