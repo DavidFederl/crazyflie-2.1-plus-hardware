@@ -1,0 +1,83 @@
+(footprint "Pad_D1.5mm"
+	(version 20241229)
+	(generator "crazyflie_gen")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Round SMD pad 1.5mm (MH_WITH_PAD)")
+	(property "Reference" "REF**"
+		(at 0 -1.75 0)
+		(layer "F.SilkS")
+		(uuid "36f77657-a335-5926-9c15-d2baac674fab")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Pad_D1.5mm"
+		(at 0 1.75 0)
+		(layer "F.Fab")
+		(uuid "c46a836a-9279-5353-b615-13d4b6dfbdb4")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5c5dee8e-8d7c-5afa-926d-2002a3deb8a1")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "Round SMD pad 1.5mm (MH_WITH_PAD)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3cff94db-45b2-5da8-9078-3cc57a944099")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd circle
+		(at 0 0)
+		(size 1.5 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "3050d1f4-4226-57d4-8378-069f511238f5")
+	)
+	(fp_rect
+		(start -0.95 -0.95)
+		(end 0.95 0.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "09885ad0-9aad-5c2a-ab4b-46f0801e96b0")
+	)
+	(fp_rect
+		(start -0.75 -0.75)
+		(end 0.75 0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3e08a961-d517-523e-945b-a225ec816bc0")
+	)
+	(embedded_fonts no)
+)

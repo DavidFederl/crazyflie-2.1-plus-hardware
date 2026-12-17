@@ -1,0 +1,105 @@
+(footprint "LED_Dual_RG_1608"
+	(version 20241229)
+	(generator "crazyflie_gen")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Dual LED red/green, common anode, 1.6x1.5mm 4-pad (1=A, 2=K green, 3=K red)")
+	(property "Reference" "REF**"
+		(at 0 -1.725 0)
+		(layer "F.SilkS")
+		(uuid "cf9cf0f0-1309-57f0-983e-022b93b6d3c7")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "LED_Dual_RG_1608"
+		(at 0 1.725 0)
+		(layer "F.Fab")
+		(uuid "4e24796c-d3fa-543f-baf2-62b04aa0cdb5")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c896e1ff-39c2-5ecd-be04-930b5cd5d597")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "Dual LED red/green, common anode, 1.6x1.5mm 4-pad (1=A, 2=K green, 3=K red)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "050a0ec8-44dc-53c0-ac20-d0f647670039")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd roundrect
+		(at -0.65 -0.45)
+		(size 0.6 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "c9ddd865-30e3-5d7d-a5be-a20903c38c13")
+	)
+	(pad "1" smd roundrect
+		(at -0.65 0.45)
+		(size 0.6 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "a7e761af-6c59-5f9c-9622-09ab4a96f9c4")
+	)
+	(pad "2" smd roundrect
+		(at 0.65 0.45)
+		(size 0.6 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "ce340691-e30b-54d9-8532-9d93ca252600")
+	)
+	(pad "3" smd roundrect
+		(at 0.65 -0.45)
+		(size 0.6 0.55)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "6b24343a-a0cc-511d-acf1-137f49c53804")
+	)
+	(fp_rect
+		(start -1.15 -0.925)
+		(end 1.15 0.925)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "506faa6f-75c7-54ef-90d6-d464bf730060")
+	)
+	(fp_rect
+		(start -0.95 -0.725)
+		(end 0.95 0.725)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "475d8719-e70e-56d4-b23f-0b2e8d71e5d0")
+	)
+	(embedded_fonts no)
+)

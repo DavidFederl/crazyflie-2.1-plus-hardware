@@ -1,0 +1,119 @@
+(footprint "Balun_0805_6pad"
+	(version 20241229)
+	(generator "crazyflie_gen")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "2.45GHz balun, 0805 6-terminal (Johanson 2450BM14 style), approximate")
+	(property "Reference" "REF**"
+		(at 0 -1.85 0)
+		(layer "F.SilkS")
+		(uuid "f98f3e4a-a061-524c-bb73-363bd24a0709")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Balun_0805_6pad"
+		(at 0 1.85 0)
+		(layer "F.Fab")
+		(uuid "a622138d-5b29-5181-8687-78ac5d973532")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f661fc16-7a35-5cd3-9ec6-4e5d3dffd4f4")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "2.45GHz balun, 0805 6-terminal (Johanson 2450BM14 style), approximate"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4c4be2b9-a8ef-51ff-b4ff-9825b9b2aeda")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd roundrect
+		(at -0.5 0.6)
+		(size 0.3 0.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "23e22c30-0d12-5b75-867b-0254ccf73749")
+	)
+	(pad "2" smd roundrect
+		(at 0 0.6)
+		(size 0.3 0.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "f5da6f95-154d-5a43-8e4e-5b679ca1932c")
+	)
+	(pad "3" smd roundrect
+		(at 0.5 0.6)
+		(size 0.3 0.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "6aa33641-cc4a-5aca-aa6e-64a711272cb2")
+	)
+	(pad "4" smd roundrect
+		(at 0.5 -0.6)
+		(size 0.3 0.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "935304a3-bf9e-589a-a7be-a4e30992ab61")
+	)
+	(pad "5" smd roundrect
+		(at 0 -0.6)
+		(size 0.3 0.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "358341a0-abe8-551b-af6c-0bf08e5fea76")
+	)
+	(pad "6" smd roundrect
+		(at -0.5 -0.6)
+		(size 0.3 0.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "9fbd39ae-cebe-55bc-a544-c53140741ff2")
+	)
+	(fp_rect
+		(start -0.85 -1.05)
+		(end 0.85 1.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "4decf702-622b-5f25-bc6f-384352f706df")
+	)
+	(fp_rect
+		(start -0.65 -0.85)
+		(end 0.65 0.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "097bd836-ea60-5132-b4f1-dbca4d838ee5")
+	)
+	(embedded_fonts no)
+)

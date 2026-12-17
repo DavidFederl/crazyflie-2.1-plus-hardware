@@ -1,0 +1,105 @@
+(footprint "TDFN-4_1.2x1.6mm_P0.5mm"
+	(version 20241229)
+	(generator "crazyflie_gen")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Vishay TDFN-4 1.2x1.6mm (SiP32431DNP), approximate land pattern")
+	(property "Reference" "REF**"
+		(at 0 -1.4 0)
+		(layer "F.SilkS")
+		(uuid "119fe1f6-adb1-5dd2-a7fb-4d65c065c3a0")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "TDFN-4_1.2x1.6mm_P0.5mm"
+		(at 0 1.4 0)
+		(layer "F.Fab")
+		(uuid "3d5c0bf5-9230-525a-851a-8ea35f07ba66")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "de02e771-bc44-52a1-ac89-e7f35c151fc9")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "Vishay TDFN-4 1.2x1.6mm (SiP32431DNP), approximate land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "40308cb6-9eab-5ab9-b65b-c9a5708aa8d1")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd roundrect
+		(at -0.5 -0.25)
+		(size 0.45 0.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "52274c57-ba97-588b-b220-f1a3f75d35b2")
+	)
+	(pad "2" smd roundrect
+		(at -0.5 0.25)
+		(size 0.45 0.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "3b6bece2-3d22-5e01-9b41-0101d404f366")
+	)
+	(pad "3" smd roundrect
+		(at 0.5 0.25)
+		(size 0.45 0.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "3619e3ca-872f-57c2-98c1-e06ac3eaeb37")
+	)
+	(pad "4" smd roundrect
+		(at 0.5 -0.25)
+		(size 0.45 0.3)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "e76da605-da77-50f8-9d7d-12f8a8ece713")
+	)
+	(fp_rect
+		(start -0.925 -0.6)
+		(end 0.925 0.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "7407c4e6-25de-5169-82b3-e5d48b721c7a")
+	)
+	(fp_rect
+		(start -0.725 -0.4)
+		(end 0.725 0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ce99da92-fa3c-5ca7-b733-1551ba87e746")
+	)
+	(embedded_fonts no)
+)

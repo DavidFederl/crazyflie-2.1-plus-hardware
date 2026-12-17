@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Crazyflie") (type "KiCad") (uri "${KIPRJMOD}/Crazyflie.pretty") (options "") (descr "Crazyflie 2.1+ project footprints"))
+)

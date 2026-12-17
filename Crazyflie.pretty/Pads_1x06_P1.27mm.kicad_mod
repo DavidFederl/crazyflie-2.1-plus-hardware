@@ -1,0 +1,119 @@
+(footprint "Pads_1x06_P1.27mm"
+	(version 20241229)
+	(generator "crazyflie_gen")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "6 SMD pads, 1.27mm pitch (SWD debug)")
+	(property "Reference" "REF**"
+		(at 0 -4.575 0)
+		(layer "F.SilkS")
+		(uuid "bfcb07b5-341b-551e-82dc-f8c7f0b37c67")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Pads_1x06_P1.27mm"
+		(at 0 4.575 0)
+		(layer "F.Fab")
+		(uuid "b69b94f5-c92a-53e6-94be-29cf0a08542c")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "23fd6642-657a-575c-8d3a-83d31b4008e3")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "6 SMD pads, 1.27mm pitch (SWD debug)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9b58b260-ef63-5842-9ece-72f78bdc2084")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd roundrect
+		(at 0 -3.175)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "8379fa1e-b772-5e73-ac4b-d204f9be2689")
+	)
+	(pad "2" smd roundrect
+		(at 0 -1.905)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "d7119d87-739f-5045-ba71-8674a4bb8844")
+	)
+	(pad "3" smd roundrect
+		(at 0 -0.635)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "4953ec8a-cc8b-5ee5-b929-2c93b070ee91")
+	)
+	(pad "4" smd roundrect
+		(at 0 0.635)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "5961be55-c6ed-52c0-a4d3-e4d93d271765")
+	)
+	(pad "5" smd roundrect
+		(at 0 1.905)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "890dac1b-8b3f-5677-8ca1-d6ff5e50e987")
+	)
+	(pad "6" smd roundrect
+		(at 0 3.175)
+		(size 1.6 0.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "8a57a5d7-060a-51ba-9783-0265198afb48")
+	)
+	(fp_rect
+		(start -1 -3.775)
+		(end 1 3.775)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "37378250-34bf-5539-8625-c8e4d45dd8cf")
+	)
+	(fp_rect
+		(start -0.8 -3.575)
+		(end 0.8 3.575)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "74420968-54ab-5407-8bc4-2084a7c1997c")
+	)
+	(embedded_fonts no)
+)

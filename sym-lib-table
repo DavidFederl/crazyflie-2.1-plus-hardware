@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Crazyflie") (type "KiCad") (uri "${KIPRJMOD}/Crazyflie.kicad_sym") (options "") (descr "Crazyflie 2.1+ project symbols"))
+)

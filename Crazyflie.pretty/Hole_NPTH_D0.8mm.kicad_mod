@@ -1,0 +1,84 @@
+(footprint "Hole_NPTH_D0.8mm"
+	(version 20241229)
+	(generator "crazyflie_gen")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Non-plated hole 0.8mm (cable relief)")
+	(property "Reference" "REF**"
+		(at 0 -1.4 0)
+		(layer "F.SilkS")
+		(uuid "61f619ce-4258-5e00-81ba-53e109a86b25")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Hole_NPTH_D0.8mm"
+		(at 0 1.4 0)
+		(layer "F.Fab")
+		(uuid "fe6cd452-ba2d-558c-b6f3-f0a7059dd9fb")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "39841830-f937-5a0c-b2cb-adc10ef06f6c")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "Non-plated hole 0.8mm (cable relief)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b98f55cf-d29f-52f8-ada6-2bcbaef09943")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 0.8 0.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(uuid "17820264-3618-57b7-a327-5a6f0aacbce3")
+	)
+	(fp_rect
+		(start -0.6 -0.6)
+		(end 0.6 0.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "468a3c72-675e-5369-82b4-426e8813ed2b")
+	)
+	(fp_rect
+		(start -0.4 -0.4)
+		(end 0.4 0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "03436dcd-5024-5787-9aa8-68ae3ec00a1a")
+	)
+	(embedded_fonts no)
+)

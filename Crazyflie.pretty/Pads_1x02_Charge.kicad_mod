@@ -1,0 +1,91 @@
+(footprint "Pads_1x02_Charge"
+	(version 20241229)
+	(generator "crazyflie_gen")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "2 SMD pads (charge input, not mounted)")
+	(property "Reference" "REF**"
+		(at 0 -1.7 0)
+		(layer "F.SilkS")
+		(uuid "cb81865a-2860-5028-8f21-2c2094da5afb")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Pads_1x02_Charge"
+		(at 0 1.7 0)
+		(layer "F.Fab")
+		(uuid "0cfbf504-f2ce-53e3-9c70-c99052f36e90")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c8783ea5-7c30-5965-beec-472c9ec4d546")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "2 SMD pads (charge input, not mounted)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "86efec7a-d0e9-5127-b3c7-6c1a95008f05")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd roundrect
+		(at -0.9 0)
+		(size 1.2 1.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "9795b5bc-d1a2-581b-9082-2e8e71f50afc")
+	)
+	(pad "2" smd roundrect
+		(at 0.9 0)
+		(size 1.2 1.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "91a9062e-3d45-54be-8df3-ea90349b963e")
+	)
+	(fp_rect
+		(start -1.7 -0.9)
+		(end 1.7 0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "321f69e3-8cc4-511c-946e-da2f61e61360")
+	)
+	(fp_rect
+		(start -1.5 -0.7)
+		(end 1.5 0.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "85d7e416-b3d8-5b7f-a27e-3e8f57b81829")
+	)
+	(embedded_fonts no)
+)

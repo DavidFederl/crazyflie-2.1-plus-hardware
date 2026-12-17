@@ -1,0 +1,105 @@
+(footprint "Pads_1x04_P1.27mm"
+	(version 20241229)
+	(generator "crazyflie_gen")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "4 SMD pads, 1.27mm pitch (nRF debug, not mounted)")
+	(property "Reference" "REF**"
+		(at 0 -3.305 0)
+		(layer "F.SilkS")
+		(uuid "cbbfd8fe-e8f6-5735-b83e-1695d2a56631")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Pads_1x04_P1.27mm"
+		(at 0 3.305 0)
+		(layer "F.Fab")
+		(uuid "2ac1bca1-5e14-556e-ad65-004ffcfe1890")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f88781bf-b794-5a0f-b187-52ed4f51172b")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "4 SMD pads, 1.27mm pitch (nRF debug, not mounted)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c5899b34-bce0-5c04-9827-f55afe2696f0")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd roundrect
+		(at 0 -1.905)
+		(size 1.2 0.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "e0161b78-dc47-5234-a675-4382980f25e9")
+	)
+	(pad "2" smd roundrect
+		(at 0 -0.635)
+		(size 1.2 0.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "c9a15ba8-91fb-5ef7-997f-7bdfeff9aa3c")
+	)
+	(pad "3" smd roundrect
+		(at 0 0.635)
+		(size 1.2 0.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "17655939-a98c-50a3-8fbc-936cc61f238f")
+	)
+	(pad "4" smd roundrect
+		(at 0 1.905)
+		(size 1.2 0.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.25)
+		(uuid "5421a599-b720-56f7-8018-990ed8df5937")
+	)
+	(fp_rect
+		(start -0.8 -2.505)
+		(end 0.8 2.505)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "1f1cbd77-c9d2-50b4-821f-9d98b7b436df")
+	)
+	(fp_rect
+		(start -0.6 -2.305)
+		(end 0.6 2.305)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "5e9e6d8a-ce0a-5981-87a6-781574734004")
+	)
+	(embedded_fonts no)
+)
